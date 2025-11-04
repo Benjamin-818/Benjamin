@@ -1,66 +1,136 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>818 Music — Beats</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>818 Music</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #111;
+        }
+        header {
+            background-color: #008080;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: #f7f7f7;
+            padding: 15px 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: #008080;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ff6f61;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+        .beats-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .beat-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .beat-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .beat-card h3 {
+            margin: 15px 0 5px 0;
+        }
+        .beat-card p {
+            margin: 0 15px 15px 15px;
+            color: #555;
+        }
+        .beat-card .price {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .buy-button {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 25px;
+            font-weight: bold;
+            color: #008080;
+            border: 2px solid #008080;
+            background-color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        .buy-button:hover {
+            background-color: #008080;
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+    </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="brand">
-      <h1>818<span class="dot">.</span>Music</h1>
-    </div>
-    <nav class="nav">
-      <a href="#beats">Beats</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+    <header>
+        <h1>818 Music</h1>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#beats">Beats</a>
     </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-inner">
-        <h2>Pro beats. Clean design. Instant delivery.</h2>
-        <p>High-quality instrumentals for artists, creators, and placements.</p>
-        <a class="cta" href="#beats">Browse Beats</a>
-      </div>
+    <!-- Home Section -->
+    <section id="home" class="container">
+        <h2>Welcome to 818 Music</h2>
+        <p>Your destination for premium beats and instrumentals.</p>
     </section>
 
-    <section id="beats" class="beats">
-      <h3>Beats</h3>
-      <p class="subtitle">Preview and buy. Each beat includes a standard lease. Contact for exclusive rights.</p>
-
-      <div class="beat-grid" id="beatGrid">
-        <!-- Beat items inserted by script -->
-      </div>
-
-      <div class="note">
-        <strong>Payments:</strong> PayPal, Apple Pay, Debit/Credit (via payment gateway setup). Current buttons link to placeholders — replace with your PayPal/processor links.
-      </div>
+    <!-- Beats Section -->
+    <section id="beats" class="container">
+        <h2>Our Beats</h2>
+        <div class="beats-grid">
+            <!-- Beat 1 -->
+            <div class="beat-card">
+                <img src="https://via.placeholder.com/300x200.png?text=Beat+1" alt="Beat 1">
+                <h3>Dreamwave</h3>
+                <p>Atmospheric vibes perfect for chill tracks.</p>
+                <div class="price">$25</div>
+                <a href="https://buy.stripe.com/5kQ28s6Ts4PecjqeFn2go01" class="buy-button">Buy Now</a>
+            </div>
+            <!-- Beat 2 -->
+            <div class="beat-card">
+                <img src="https://via.placeholder.com/300x200.png?text=Beat+2" alt="Beat 2">
+                <h3>Nightfall</h3>
+                <p>Dark and moody instrumental for cinematic feel.</p>
+                <div class="price">$30</div>
+                <a href="https://buy.stripe.com/5kQ28s6Ts4PecjqeFn2go01" class="buy-button">Buy Now</a>
+            </div>
+            <!-- Add more beat cards here if needed -->
+        </div>
     </section>
 
-    <section id="about" class="about">
-      <h3>About 818 Music</h3>
-      <p>818 Music crafts cinematic, modern instrumentals with a minimalist aesthetic. Beats are delivered as WAV/MP3 after purchase. Founded and produced by Ben.</p>
-    </section>
-
-    <section id="contact" class="contact">
-      <h3>Contact & Licensing</h3>
-      <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
-      <form id="contactForm">
-        <input name="name" placeholder="Your name" required />
-        <input name="email" type="email" placeholder="Email" required />
-        <textarea name="message" placeholder="Message / Licensing request" required></textarea>
-        <button type="submit">Send</button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© 818 Music — All rights reserved</p>
-  </footer>
-
-  <script src="script.js"></script>
+    <footer>
+        &copy; 2025 818 Music. All rights reserved.
+    </footer>
 </body>
 </html>
