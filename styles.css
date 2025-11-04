@@ -1,0 +1,126 @@
+/** Minimal, luxury, futuristic — teal & salmon accent **/
+:root{
+  --bg:#0b0f12;
+  --card:#0f1417;
+  --text:#e6f0ef;
+  --muted:#9fb6b2;
+  --teal:#27b5a7;
+  --salmon:#ff6f6f;
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px;
+  --maxwidth:1100px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#050607 0%, #081216 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* header */
+.site-header{
+  width:100%;
+  max-width:var(--maxwidth);
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:18px;
+}
+.brand h1{
+  margin:0;
+  font-size:20px;
+  letter-spacing:2px;
+}
+.brand .dot{color:var(--salmon)}
+.brand .tag{margin:4px 0 0; color:var(--muted); font-size:12px}
+
+/* nav */
+.nav a{
+  color:var(--muted);
+  margin-left:18px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* hero */
+.hero{
+  width:100%;
+  max-width:var(--maxwidth);
+  margin:28px 16px;
+  padding:34px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:var(--radius);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.hero-inner{text-align:center}
+.hero h2{margin:0 0 8px; font-size:28px}
+.hero p{color:var(--muted); margin:0 0 16px}
+.cta{
+  background:linear-gradient(90deg,var(--teal),var(--salmon));
+  color:#041213;
+  padding:12px 20px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* beats grid */
+.beats{width:100%; max-width:var(--maxwidth); margin:18px 16px; padding:18px}
+.beats h3{margin-top:0}
+.subtitle{color:var(--muted)}
+.beat-grid{
+  display:grid;
+  gap:16px;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  margin-top:14px;
+}
+.beat{
+  background:var(--card);
+  padding:14px;
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.5);
+}
+.beat .meta{display:flex; justify-content:space-between; align-items:center}
+.beat .title{font-weight:700}
+.beat audio{width:100%}
+.buy-row{display:flex; gap:8px; align-items:center}
+.btn{
+  padding:8px 12px;
+  border-radius:10px;
+  border:0;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn-paypal{background:linear-gradient(90deg,var(--teal),#0aa49a); color:#031012}
+.btn-apple{background:linear-gradient(90deg,var(--salmon),#ff8f8f); color:#200808}
+
+/* about & contact */
+.about, .contact{width:100%; max-width:var(--maxwidth); margin:18px 16px; padding:18px; background:var(--glass); border-radius:12px}
+.contact form{display:flex; flex-direction:column; gap:10px}
+.contact input, .contact textarea{
+  padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:var(--text)
+}
+.contact button{align-self:flex-start; padding:10px 14px; border-radius:8px; background:var(--teal); color:#041213; border:0; font-weight:700}
+
+/* footer */
+.site-footer{width:100%; max-width:var(--maxwidth); padding:10px; text-align:center; color:var(--muted); margin:14px 0 40px}
+
+/* responsive tweaks */
+@media (max-width:600px){
+  .hero h2{font-size:20px}
+  .brand h1{font-size:18px}
+}
